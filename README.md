@@ -6,17 +6,22 @@ It uses a **TF-IDF vectorizer** and a **Passive Aggressive Classifier** trained 
 ---
 
 ## 🚀 Demo
-🎯 **Try the live app:** [Streamlit Cloud Link](https://yourapp.streamlit.app)  
+🎯 **Try the live app:** [Streamlit Cloud Link](https://fake-news-classifier-epure-razvan.streamlit.app)  
 *(Or run it locally — see instructions below.)*
 
 ---
 
 ## 📂 Project Structure
 ├── app.py # Streamlit web app
+
 ├── news_classifier.ipynb # Jupyter notebook (EDA, training)
+
 ├── model.pkl # Trained ML model
+
 ├── vectorizer.pkl # TF-IDF vectorizer
+
 ├── requirements.txt # Dependencies
+
 └── README.md # Project overview
 
 
@@ -24,7 +29,7 @@ It uses a **TF-IDF vectorizer** and a **Passive Aggressive Classifier** trained 
 
 ## 🧠 Model Overview
 - **Algorithm:** PassiveAggressiveClassifier  
-- **Accuracy:** 99.09% ✅  
+- **Accuracy:** 99.15% ✅  
 - **Libraries:** Scikit-learn, Pandas, NLTK, Streamlit  
 
 ---
@@ -35,14 +40,13 @@ git clone https://github.com/Razvan183/fake-news-classifier.git
 cd Fake News
 pip install -r requirements.txt
 streamlit run app.py
+```
 
-📊 Results
-Metric	Score
-Accuracy	95.2%
-Precision	0.94
-Recall	0.95
+## 📊 Results
+<img width="522" height="218" alt="image" src="https://github.com/user-attachments/assets/85873583-a685-4ba4-8b88-92504879290c" />
+<img width="510" height="380" alt="image" src="https://github.com/user-attachments/assets/88886d8d-5804-445d-b73a-eef97597e744" />
+<img width="510" height="355" alt="image" src="https://github.com/user-attachments/assets/6f6857a2-ddb2-4108-9d20-ae92fe90ab81" />
 
-(Include visuals from your notebook here — e.g., confusion matrix or word cloud)
 
 👤 Author
 
